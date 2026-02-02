@@ -1,3 +1,4 @@
+try{var s=document.getElementById("jsStatus"); if(s) s.remove();}catch(e){}
 // League UI Rebuild (no admin lock)
 // Data is stored in localStorage only.
 

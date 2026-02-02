@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
   <title>League UI</title>
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=1770026163" />
 </head>
 <body>
   <div class="app">
@@ -61,6 +61,19 @@
   <!-- Modal root -->
   <div class="modalRoot" id="modalRoot" hidden></div>
 
-  <script src="app.js"></script>
+  <script src="app.js?v=1770026163"></script>
+
+  <div id="jsStatus" style="position:fixed;left:10px;bottom:10px;z-index:99;padding:10px 12px;border-radius:14px;border:1px solid rgba(255,255,255,.14);background:rgba(0,0,0,.35);color:rgba(255,255,255,.85);font-size:12px;backdrop-filter:blur(8px)">
+    JS読み込み中…
+  </div>
+  <script>
+    // If app.js loads, it will remove this
+    setTimeout(function(){
+      var el=document.getElementById('jsStatus');
+      if(!el) return;
+      el.innerHTML = "⚠️ JavaScriptが読み込めていません（app.js 404など）。\nGitHubの /beta/ に index.html・app.js・styles.css を同じ階層で置いてください。";
+    }, 2500);
+  </script>
+
 </body>
 </html>
