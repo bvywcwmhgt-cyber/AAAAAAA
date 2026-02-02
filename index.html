@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
+  <title>League UI</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar card">
+      <div class="top-left">
+        <div class="logoBox" id="leagueLogo"></div>
+        <div class="topTitles">
+          <div class="leagueName" id="leagueName">League</div>
+          <div class="seasonRow">
+            <button class="iconBtn" id="btnSeasonPrev" aria-label="prev">‹</button>
+            <div class="seasonLabel" id="seasonLabel">Season 1</div>
+            <button class="iconBtn" id="btnSeasonNext" aria-label="next">›</button>
+          </div>
+        </div>
+      </div>
+      <div class="top-right">
+        <button class="btn" id="btnManage">管理</button>
+        <button class="btn" id="btnSeasonNew">新シーズン作成</button>
+        <button class="btn" id="btnSeasonEnd">シーズン終了</button>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="card">
+        <div class="sectionHeader">
+          <div class="divTabs" id="divTabs"></div>
+          <button class="btn btn--ghost" id="btnHistory">戦績（歴代）</button>
+        </div>
+
+        <div class="tableWrap">
+          <table class="table">
+            <thead>
+              <tr>
+                <th class="col-rank">順位</th>
+                <th class="col-team">チーム</th>
+                <th>試合</th>
+                <th>勝</th>
+                <th>分</th>
+                <th>負</th>
+                <th>得点</th>
+                <th>失点</th>
+                <th>差</th>
+                <th>勝点</th>
+              </tr>
+            </thead>
+            <tbody id="standingsBody"></tbody>
+          </table>
+          <div class="emptyHint" id="emptyHint">管理 → チーム追加 でチームを作成してください。</div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Modal root -->
+  <div class="modalRoot" id="modalRoot" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
